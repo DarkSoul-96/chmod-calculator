@@ -1,5 +1,7 @@
 # chmod-calculator — never guess file permissions again, EN/AR
 
+[![CI](https://github.com/DarkSoul-96/chmod-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/chmod-calculator/actions/workflows/ci.yml)
+
 **Convert chmod permissions between octal (755), rwx (rwxr-xr-x) and plain language — offline, no dependencies.**
 **حوّل صلاحيات chmod بين الرقم (755) والحروف (rwxr-xr-x) والشرح البسيط — أوفلاين ومن غير مكتبات.**
 
